@@ -1,0 +1,8 @@
+export const properties = [
+  { id: 1, builder: "Deep Sheetal Engineering Pvt. Ltd.", title: "Grand Saphire", type: "flat", bhk: "2-3", status: "Ongoing Project", pricePerSqft: "6,000", location: "R.K Puram, Danapur, Patna, Bihar, 801503", price: "₹96 Lakh Onwards", image: "/images/grand-saphire.jpg" },
+  { id: 2, builder: "Deep Sheetal Engineering Pvt. Ltd.", title: "Meridian Square", type: "flat", bhk: "1-2-3", status: "Ready to Move", pricePerSqft: "4,000", location: "New A.G Colony, BalaJi Colony, Patna, Bihar", price: "₹90 Lakh Onwards", image: "/images/meridian-square.jpg" },
+  { id: 3, builder: "Deep Sheetal Engineering Pvt. Ltd.", title: "Park West Extension", type: "flat", bhk: "2-3", status: "Ongoing Project", pricePerSqft: "6,100", location: "R.K Puram, Balaji Nagar, Patna, Bihar, 80503", price: "₹97 Lakh Onwards", image: "/images/parkwest-extension.jpg" },
+  { id: 4, builder: "Deep Sheetal Engineering Pvt. Ltd.", title: "Raj Vihar", type: "flat", bhk: "2-3", status: "Ready to Move", pricePerSqft: "8,500", location: "R.P.S Road, Patna, Bihar, 801503", price: "₹1.8 Cr Onwards", image: "/images/raj-vihar.png" },
+  { id: 5, builder: "Deep Sheetal Engineering Pvt. Ltd.", title: "Park West", type: "flat", bhk: "2-3", status: "Ready to Move", pricePerSqft: "6,100", location: "New A.G Colony, BalaJi Colony, Danapur, Patna, Bihar, 801503", price: "₹72 Lakh Onwards", image: "/images/parkwest.jpg" },
+  { id: 6, builder: "Star India Construction Pvt. Ltd.", title: "Tech Town", type: "plot", bhk: "1200 | 2400 | 3600 Sq Ft", status: "Ongoing Project", pricePerSqft: "1499", location: "IIT, Bihta, Patna, Bihar, 801503", price: "₹18 Lakh", image: "/images/tech-town.png" },
+];
